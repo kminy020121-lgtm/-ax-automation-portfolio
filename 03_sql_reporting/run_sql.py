@@ -1,6 +1,6 @@
 """Run the weekly style SQL on the sample CSV with DuckDB and cross-check the result.
 
-Run:  python 02_sql_reporting/run_sql.py
+Run:  python 03_sql_reporting/run_sql.py
 Out:  reports/weekly_style_sales.csv
 """
 from pathlib import Path

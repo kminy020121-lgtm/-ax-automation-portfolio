@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mock registration screen (synthetic)</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 24px; color: #111827; font-size: 14px; }
+  .bar { display: flex; gap: 8px; align-items: center; margin-bottom: 12px; }
+  table { border-collapse: collapse; width: 100%; margin-bottom: 16px; }
+  th, td { border: 1px solid #e5e7eb; padding: 4px 8px; text-align: left; }
+  tbody tr { cursor: pointer; } tbody tr.sel { background: #eef2ff; }
+  #detail { display: grid; grid-template-columns: 140px 220px; gap: 6px 12px; align-items: center; }
+  #msg { margin-top: 12px; color: #4338ca; }
+</style>
+</head>
+<body>
+<h3>License registration — style master (mock, synthetic data)</h3>
+<div class="bar">
+  Season <select id="season"><option>27S</option><option>27F</option></select>
+  Status <select id="status"><option value="N">Unregistered</option><option value="">All</option></select>
+  <button id="search">Search</button>
+</div>
+<table id="grid"><thead><tr><th>Style</th><th>Season</th><th>Item</th><th>Color</th><th>Registered</th></tr></thead><tbody></tbody></table>
+<div id="detail">
+  <b>Style</b><span id="d-style">—</span>
+  <label for="f-play_season">Play season</label><input id="f-play_season">
+  <label for="f-play_brand">Play brand</label><input id="f-play_brand">
+  <label for="f-class">Class</label><input id="f-class">
+  <label for="f-gender">Gender</label><input id="f-gender">
+  <label for="f-player">Player</label><input id="f-player">
+  <label for="f-descriptive">Descriptive</label><input id="f-descriptive">
+  <label for="f-attribute_code">Attribute code</label><input id="f-attribute_code">
+  <label for="f-asset_code">Asset code</label><input id="f-asset_code">
+  <span></span><button id="save">Save</button>
+</div>
+<div id="msg"></div>
+<script>
+const KEYS = ["play_season", "play_brand", "class", "gender", "player", "descriptive", "attribute_code"];
+const DB = {};          // the "system": style_no -> record
+let current = null;
+
+window.seed = rows => { rows.forEach(r => DB[r.style_no] = { ...r, locked: r.registered, attrs: {}, asset_code: "" }); render(); };
+window.record = s => DB[s] ? JSON.parse(JSON.stringify(DB[s])) : null;
+
+function render() {
+  const season = document.getElementById("season").value, status = document.getElementById("status").value;
+  const tb = document.querySelector("#grid tbody");
+  tb.innerHTML = "";
+  Object.values(DB).filter(r => r.season === season && (!status || r.registered === status))
+    .sort((a, b) => a.style_no.localeCompare(b.style_no))
+    .forEach(r => {
+      const tr = document.createElement("tr");
+      Object.assign(tr.dataset, { style: r.style_no, season: r.season, item: r.item, color: r.color_code, registered: r.registered });
+      [r.style_no, r.season, r.item, r.color_code, r.registered].forEach(v => { const td = document.createElement("td"); td.textContent = v; tr.appendChild(td); });
+      tr.onclick = () => select(r.style_no, tr);
+      tb.appendChild(tr);
+    });
+}
+
+function select(s, tr) {
+  current = s;
+  document.querySelectorAll("#grid tr.sel").forEach(t => t.classList.remove("sel"));
+  tr.classList.add("sel");
+  document.getElementById("d-style").textContent = s;
+  KEYS.concat("asset_code").forEach(k => document.getElementById("f-" + k).value = "");
+}
+
+document.getElementById("search").onclick = render;
+document.getElementById("save").onclick = () => {
+  const msg = document.getElementById("msg");
+  if (!current) { alert("Select a style first."); return; }
+  const r = DB[current];
+  if (r.locked === "Y") { alert(current + " is locked."); return; }
+  const vals = Object.fromEntries(KEYS.map(k => [k, document.getElementById("f-" + k).value.trim()]));
+  const asset = document.getElementById("f-asset_code").value.trim();
+  if (KEYS.some(k => !vals[k]) || !asset) { alert("All fields are required."); return; }
+  if (!confirm("Save " + current + "?")) return;
+  Object.assign(r, { attrs: vals, asset_code: asset, registered: "Y", locked: "Y" });
+  msg.textContent = "Saved " + current;
+  msg.dataset.last = current;
+  render();
+};
+</script>
+</body>
+</html>

@@ -1,7 +1,7 @@
 # 04 · How the dashboards get internal data
 
 At work I don't download spreadsheets to build dashboards. I work with **Claude Code**, which
-connects to the company's **internal data knowledge-graph API**:
+connects through **MCP** to the company's **internal data knowledge graph**:
 
 1. **Find the right data.** Claude Code looks up, in the knowledge graph, which internal API or
    sales view answers the question (for example "weekly sales by style, this season").

@@ -1,0 +1,34 @@
+{
+  "_note": "Synthetic rules. The real licensor guideline, attribute codes and team codes are internal and are not included.",
+  "scope_items": ["HD", "MT", "JP", "WJ", "TS", "PQ", "PT", "SP", "SK", "OP", "KC"],
+  "out_of_scope_items": ["CP", "BN", "BG", "BK", "SH", "SO", "GL"],
+  "fixed_attributes": {
+    "play_season": "Regular Season",
+    "play_brand": "Genuine Merchandise",
+    "class": "Non-Replica",
+    "player": "Non-Player"
+  },
+  "gender_by_char2": {"A": "Adult", "F": "Women", "M": "Men"},
+  "descriptive_by_item": {
+    "HD": "Hooded sweatshirts", "MT": "Pullover sweatshirts", "OP": "Pullover sweatshirts",
+    "JP": "Jackets", "WJ": "Jackets", "KC": "Jackets - Wool",
+    "TS": "T-shirts", "PQ": "T-shirts",
+    "PT": "Pants", "SP": "Pants", "SK": "Skirts"
+  },
+  "winter_pants": {"items": ["PT"], "style_suffix": "6", "descriptive": "Fleece pants"},
+  "women_only_items": ["SK", "OP"],
+  "attribute_code": {
+    "Hooded sweatshirts|Adult": "A-1001", "Hooded sweatshirts|Women": "A-1002", "Hooded sweatshirts|Men": "A-1003",
+    "Pullover sweatshirts|Adult": "A-1011", "Pullover sweatshirts|Women": "A-1012", "Pullover sweatshirts|Men": "A-1013",
+    "Jackets|Adult": "A-2001", "Jackets|Women": "A-2002", "Jackets|Men": "A-2003",
+    "Jackets - Wool|Adult": "A-2011", "Jackets - Wool|Women": "A-2012",
+    "T-shirts|Adult": "A-3001", "T-shirts|Women": "A-3002", "T-shirts|Men": "A-3003",
+    "Pants|Adult": "A-4001", "Pants|Women": "A-4002", "Pants|Men": "A-4003",
+    "Fleece pants|Adult": "A-4011", "Fleece pants|Women": "A-4012",
+    "Skirts|Women": "A-5002"
+  },
+  "asset_by_color_prefix": {
+    "07": "TEAM-07", "09": "TEAM-09", "10": "TEAM-10", "13": "TEAM-13",
+    "43": "TEAM-43", "46": "TEAM-46", "50": "TEAM-50"
+  }
+}

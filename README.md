@@ -9,35 +9,43 @@ and are not included.
 
 | Folder | What it shows | Skills |
 |---|---|---|
-| `01_consistency_check/` | Compares product data between two systems that use different formats, with field rules kept in `rules.json`, and outputs only the rows a reviewer must fix | Python, rule design, data validation |
-| `02_sql_reporting/` | Weekly style performance query (window functions: week-over-week %, cumulative sell-through, rank) run with DuckDB and cross-checked against raw totals. `review_store.sql` is the PostgreSQL schema behind the shared review app (rules + change history + done marks) | SQL, PostgreSQL schema design, transactions |
-| `03_report_pipeline/` | Collect → aggregate → LLM summary → HTML report → messenger webhook. Falls back to a rule-based summary when no LLM is available | Python, Claude API, automation |
-| `04_internal_data_access/` | How Claude Code finds and queries internal data through the company's data knowledge-graph API (simplified, placeholders only) | API integration, Claude Code workflow |
-| `tests/` | Tests for the checker, the SQL cross-check and the pipeline | Testing |
+| `01_registration_automation/` | Registers new styles in a system following a licensor's guideline: rules decide the codes, then preview → one pilot record → batch → re-query check. Styles the rules cannot decide go to a person. Optional Playwright backend drives a mock screen (RPA) | Python, rule design, RPA, verification |
+| `02_consistency_check/` | Compares product data (category, fabric, fiber content, fill) between two systems that use different formats, with field rules kept in `rules.json`, and outputs only the rows a reviewer must fix | Python, rule design, data validation |
+| `03_sql_reporting/` | Weekly style performance query (window functions: week-over-week %, cumulative sell-through, rank) run with DuckDB and cross-checked against raw totals. `review_store.sql` is the PostgreSQL schema behind the shared review app (rules + change history + done marks) | SQL, PostgreSQL schema design, transactions |
+| `04_report_pipeline/` | Collect → aggregate → LLM summary → HTML report → messenger webhook. Falls back to a rule-based summary when no LLM is available | Python, Claude API, automation |
+| `05_internal_data_access/` | How Claude Code, connected through MCP to the company's data knowledge graph, finds and queries internal data (simplified, placeholders only) | MCP, API integration, Claude Code workflow |
+| `tests/` | Tests for the registration rules and run order, the checker, the SQL cross-check and the pipeline | Testing |
 
 ## Run
 
 ```bash
 pip install -r requirements.txt
 python generate_sample_data.py                 # synthetic data -> data/
-python 01_consistency_check/check_master_data.py
-python 02_sql_reporting/run_sql.py
-python 03_report_pipeline/pipeline.py          # optional: ANTHROPIC_API_KEY, WEBHOOK_URL
+python 01_registration_automation/register.py  # --backend browser: drive the mock screen
+python 02_consistency_check/check_master_data.py
+python 03_sql_reporting/run_sql.py
+python 04_report_pipeline/pipeline.py          # optional: ANTHROPIC_API_KEY, WEBHOOK_URL
 python -m pytest tests                         # or: python tests/test_demos.py
 ```
 
-Sample output (01): `checked 120 products -> 21 need review` — split by field (fiber content, category,
+Sample output (01): `62 unregistered -> register 42, skip 14, review 6` → pilot OK → `42/42 match the plan`.
+
+Sample output (02): `checked 120 products -> 21 need review` — split by field (fiber content, category,
 fill type, missing rows, fabric).
 
 ## How these map to the real work
 
-- **01 ↔ cross-system check app (in production, team-shared).** Our product lifecycle system and our
+- **01 ↔ license registration automation (in use).** New apparel styles must be registered in an
+  internal system with the attribute and asset codes a licensor's guideline requires. I turned the
+  guideline into rules and automated entry on the system's screen with the same preview → pilot → batch →
+  re-query order; non-apparel items are skipped and ambiguous styles are confirmed by a person before saving.
+- **02 ↔ cross-system check app (in production, team-shared).** Our product lifecycle system and our
   internal planning sheet describe the same products in different formats. I built a shared app that
   compares them field by field with per-item matching rules. Reviewers fix only the flagged rows, and
   their rules and progress are stored in PostgreSQL (`review_store.sql`).
-- **02 ↔ weekly sales dashboards.** Weekly style queries against internal sales views, followed by a
+- **03 ↔ weekly sales dashboards.** Weekly style queries against internal sales views, followed by a
   verification step (total = sum of parts) before anything is shared.
-- **03 ↔ weekly customer-feedback report.** Data collection, an LLM summary by product and automatic
+- **04 ↔ weekly customer-feedback report.** Data collection, an LLM summary by product and automatic
   delivery to the team messenger every week. Report production time fell by about 92%.
 
 ## Notes

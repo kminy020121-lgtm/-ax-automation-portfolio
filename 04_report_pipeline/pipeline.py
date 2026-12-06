@@ -7,7 +7,7 @@ than building it by hand), here on synthetic data.
   otherwise a rule-based summary, so the demo always runs.
 - Delivery: posts to WEBHOOK_URL if set (e.g. a team messenger incoming webhook); otherwise dry-run.
 
-Run:  python 03_report_pipeline/pipeline.py
+Run:  python 04_report_pipeline/pipeline.py
 Out:  reports/weekly_report.html
 """
 import csv

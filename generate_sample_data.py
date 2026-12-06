@@ -86,6 +86,33 @@ def voc(n=200):
     return rows
 
 
+def new_styles(n=80):
+    """New styles waiting for license registration (01_registration_automation).
+    Mostly apparel in scope, plus non-apparel (out of scope), a few already registered,
+    another season, and some rows the rules cannot decide (unknown gender / team / item conflict)."""
+    rng = random.Random(7)
+    apparel = ["HD", "MT", "JP", "WJ", "TS", "PQ", "PT", "SP", "SK", "OP", "KC"]
+    other = ["CP", "BG", "SH", "SO"]
+    teams = ["07", "09", "10", "13", "43", "46", "50"]
+    rows = []
+    for i in range(1, n + 1):
+        item = rng.choice(other) if rng.random() < 0.12 else rng.choice(apparel)
+        gender = "F" if item in ("SK", "OP") else rng.choice("AAAFM")
+        team = rng.choice(teams)
+        season = "27S" if rng.random() < 0.9 else "27F"
+        r = rng.random()
+        if r < 0.04:
+            gender = "X"                       # unknown gender code
+        elif r < 0.08:
+            team = "88"                        # team code not in the logo table
+        elif r < 0.10 and item in ("SK", "OP"):
+            gender = "A"                       # women-only item marked adult
+        rows.append({"style_no": f"7{gender}{item}{i:03d}{rng.choice('0126')}",
+                     "season": season, "item": item, "color_code": f"{team}{rng.choice(['BK', 'WH', 'NV', 'CR'])}",
+                     "registered": "Y" if rng.random() < 0.1 else "N"})
+    return rows
+
+
 def write(name, rows):
     DATA.mkdir(exist_ok=True)
     with open(DATA / name, "w", newline="", encoding="utf-8") as f:
@@ -101,3 +128,4 @@ if __name__ == "__main__":
     write("system_b_products.csv", b)
     write("weekly_sales.csv", weekly_sales())
     write("voc.csv", voc())
+    write("new_styles.csv", new_styles())

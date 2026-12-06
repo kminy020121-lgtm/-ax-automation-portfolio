@@ -6,7 +6,7 @@ two systems describe the same product in different formats (Korean vs English ca
 them row by row; this script normalizes each field with a rule from rules.json and lists only the
 rows a person needs to fix.
 
-Run:  python 01_consistency_check/check_master_data.py
+Run:  python 02_consistency_check/check_master_data.py
 Out:  reports/mismatches.csv  + summary in the console
 """
 import csv
