@@ -1,0 +1,12 @@
+{
+  "_comment": "Field-matching rules between System A (registration) and System B (internal standard). Editing this file changes the check without touching code.",
+  "key": ["product_id", "product_id"],
+  "fields": [
+    {"name": "Category", "a": "category", "b": "CATEGORY", "method": "lookup",
+     "lookup": {"점퍼": "Jumper", "자켓": "Jacket", "베스트": "Vest", "코트": "Coat"}},
+    {"name": "Fabric", "a": "fabric", "b": "FABRIC_NM", "method": "prefix", "sep": "_"},
+    {"name": "Fiber content", "a": "fiber_content", "b": "FIBER_CONTENT", "method": "fiber",
+     "abbr": {"N": "Nylon", "P": "Polyester", "C": "Cotton", "W": "Wool", "SP": "Spandex"}},
+    {"name": "Fill type", "a": "fill_type", "b": "FILL_TYPE", "method": "exact"}
+  ]
+}

@@ -1,0 +1,201 @@
+week,style_id,topic,sentiment,comment
+8,S012,fit,negative,Shoulders feel tight
+7,S017,color,negative,Color looks different from photos
+7,S006,color,negative,Color looks different from photos
+8,S020,fit,positive,Length is perfect
+7,S008,quality,negative,Stitching came loose
+8,S009,color,positive,Love the color
+8,S022,fit,negative,Shoulders feel tight
+8,S012,quality,negative,Zipper feels cheap
+8,S015,warmth,negative,Not warm enough below zero
+8,S028,warmth,positive,Very warm for the weight
+7,S013,color,negative,Color looks different from photos
+8,S001,warmth,negative,Not warm enough below zero
+7,S019,color,positive,Love the color
+8,S027,fit,positive,Length is perfect
+8,S008,warmth,positive,Very warm for the weight
+8,S022,quality,positive,Fabric feels premium
+7,S029,quality,positive,Fabric feels premium
+8,S002,fit,negative,Shoulders feel tight
+7,S030,warmth,positive,Very warm for the weight
+8,S006,warmth,negative,Not warm enough below zero
+8,S017,quality,negative,Zipper feels cheap
+8,S030,warmth,positive,Very warm for the weight
+8,S026,color,positive,Love the color
+7,S005,fit,negative,Shoulders feel tight
+8,S028,quality,positive,Fabric feels premium
+8,S001,warmth,positive,Very warm for the weight
+8,S012,warmth,positive,Very warm for the weight
+8,S004,warmth,negative,Not warm enough below zero
+7,S020,quality,negative,Stitching came loose
+7,S021,warmth,positive,Very warm for the weight
+8,S004,color,positive,Love the color
+7,S010,quality,negative,Zipper feels cheap
+7,S008,color,negative,Color looks different from photos
+8,S012,quality,negative,Stitching came loose
+8,S021,color,negative,Color looks different from photos
+8,S009,fit,negative,Shoulders feel tight
+8,S007,fit,positive,Length is perfect
+7,S028,color,positive,Love the color
+8,S018,warmth,positive,Very warm for the weight
+8,S009,warmth,positive,Very warm for the weight
+8,S003,quality,negative,Zipper feels cheap
+7,S002,quality,positive,Fabric feels premium
+7,S026,warmth,positive,Very warm for the weight
+7,S019,quality,negative,Zipper feels cheap
+8,S025,quality,negative,Zipper feels cheap
+7,S009,quality,positive,Fabric feels premium
+8,S026,quality,negative,Zipper feels cheap
+7,S005,quality,negative,Zipper feels cheap
+7,S019,fit,negative,Shoulders feel tight
+7,S009,warmth,positive,Very warm for the weight
+8,S017,fit,negative,"Runs small, size up"
+7,S016,fit,positive,Length is perfect
+7,S015,color,positive,Love the color
+7,S024,quality,positive,Fabric feels premium
+7,S002,warmth,negative,Not warm enough below zero
+8,S022,color,positive,Love the color
+8,S003,fit,negative,Shoulders feel tight
+7,S003,fit,negative,Shoulders feel tight
+8,S013,quality,negative,Stitching came loose
+8,S004,warmth,negative,Not warm enough below zero
+7,S014,fit,positive,Length is perfect
+8,S011,color,negative,Color looks different from photos
+8,S024,color,positive,Love the color
+8,S011,fit,negative,Shoulders feel tight
+7,S022,warmth,negative,Not warm enough below zero
+7,S027,color,negative,Color looks different from photos
+8,S004,fit,negative,"Runs small, size up"
+7,S019,warmth,positive,Very warm for the weight
+8,S012,warmth,positive,Very warm for the weight
+8,S020,color,negative,Color looks different from photos
+7,S019,warmth,negative,Not warm enough below zero
+8,S008,quality,negative,Zipper feels cheap
+8,S004,fit,negative,Shoulders feel tight
+8,S028,warmth,positive,Very warm for the weight
+8,S001,fit,positive,Length is perfect
+8,S030,quality,negative,Stitching came loose
+7,S006,warmth,negative,Not warm enough below zero
+8,S003,quality,positive,Fabric feels premium
+7,S003,quality,positive,Fabric feels premium
+8,S015,quality,negative,Stitching came loose
+8,S010,warmth,positive,Very warm for the weight
+7,S005,warmth,positive,Very warm for the weight
+7,S022,quality,positive,Fabric feels premium
+8,S022,fit,negative,Shoulders feel tight
+8,S014,color,positive,Love the color
+7,S012,warmth,positive,Very warm for the weight
+8,S022,color,negative,Color looks different from photos
+7,S008,color,positive,Love the color
+7,S007,color,negative,Color looks different from photos
+7,S025,warmth,positive,Very warm for the weight
+8,S004,warmth,negative,Not warm enough below zero
+8,S006,fit,negative,Shoulders feel tight
+7,S017,quality,negative,Stitching came loose
+8,S028,warmth,positive,Very warm for the weight
+7,S015,fit,negative,Shoulders feel tight
+8,S019,fit,negative,Shoulders feel tight
+8,S004,color,positive,Love the color
+8,S006,color,negative,Color looks different from photos
+7,S014,color,positive,Love the color
+8,S019,fit,negative,"Runs small, size up"
+8,S028,color,negative,Color looks different from photos
+7,S011,warmth,negative,Not warm enough below zero
+7,S017,quality,negative,Zipper feels cheap
+8,S024,quality,negative,Stitching came loose
+7,S005,quality,negative,Zipper feels cheap
+7,S020,warmth,positive,Very warm for the weight
+7,S006,quality,positive,Fabric feels premium
+8,S022,color,positive,Love the color
+7,S015,warmth,negative,Not warm enough below zero
+8,S021,fit,negative,Shoulders feel tight
+7,S012,warmth,negative,Not warm enough below zero
+8,S015,fit,negative,Shoulders feel tight
+8,S027,fit,negative,"Runs small, size up"
+7,S020,warmth,positive,Very warm for the weight
+7,S015,color,positive,Love the color
+8,S017,quality,negative,Stitching came loose
+8,S004,quality,negative,Zipper feels cheap
+7,S002,warmth,positive,Very warm for the weight
+8,S015,quality,positive,Fabric feels premium
+8,S030,quality,negative,Stitching came loose
+8,S025,warmth,negative,Not warm enough below zero
+8,S003,warmth,positive,Very warm for the weight
+8,S010,warmth,positive,Very warm for the weight
+8,S003,warmth,positive,Very warm for the weight
+8,S021,quality,negative,Stitching came loose
+7,S010,color,negative,Color looks different from photos
+7,S022,color,positive,Love the color
+8,S017,fit,positive,Length is perfect
+8,S010,warmth,positive,Very warm for the weight
+8,S025,quality,negative,Zipper feels cheap
+7,S005,color,negative,Color looks different from photos
+8,S028,quality,negative,Zipper feels cheap
+7,S022,fit,positive,Length is perfect
+8,S005,warmth,positive,Very warm for the weight
+7,S024,quality,negative,Zipper feels cheap
+8,S012,color,negative,Color looks different from photos
+8,S025,quality,negative,Stitching came loose
+7,S010,color,negative,Color looks different from photos
+8,S022,color,negative,Color looks different from photos
+8,S025,color,positive,Love the color
+7,S027,color,positive,Love the color
+7,S028,quality,positive,Fabric feels premium
+8,S028,warmth,positive,Very warm for the weight
+7,S010,warmth,positive,Very warm for the weight
+8,S015,fit,negative,"Runs small, size up"
+7,S030,quality,negative,Stitching came loose
+8,S030,quality,negative,Stitching came loose
+7,S013,fit,negative,Shoulders feel tight
+8,S003,warmth,positive,Very warm for the weight
+7,S011,warmth,positive,Very warm for the weight
+8,S026,fit,positive,Length is perfect
+7,S010,quality,negative,Zipper feels cheap
+8,S015,color,negative,Color looks different from photos
+7,S009,fit,negative,"Runs small, size up"
+8,S004,quality,negative,Zipper feels cheap
+8,S004,warmth,positive,Very warm for the weight
+8,S021,fit,negative,"Runs small, size up"
+7,S027,color,negative,Color looks different from photos
+7,S023,color,negative,Color looks different from photos
+8,S001,quality,negative,Stitching came loose
+8,S006,warmth,positive,Very warm for the weight
+8,S003,fit,positive,Length is perfect
+8,S002,fit,negative,Shoulders feel tight
+8,S024,color,positive,Love the color
+7,S012,fit,negative,Shoulders feel tight
+7,S025,quality,positive,Fabric feels premium
+7,S012,warmth,positive,Very warm for the weight
+8,S023,warmth,positive,Very warm for the weight
+7,S003,color,negative,Color looks different from photos
+8,S007,color,negative,Color looks different from photos
+7,S011,fit,negative,"Runs small, size up"
+8,S009,warmth,negative,Not warm enough below zero
+7,S010,fit,positive,Length is perfect
+8,S009,warmth,positive,Very warm for the weight
+8,S029,fit,negative,Shoulders feel tight
+8,S011,color,positive,Love the color
+8,S012,quality,negative,Stitching came loose
+8,S003,warmth,positive,Very warm for the weight
+8,S011,color,negative,Color looks different from photos
+8,S022,fit,negative,"Runs small, size up"
+8,S020,warmth,negative,Not warm enough below zero
+8,S012,color,negative,Color looks different from photos
+8,S020,color,negative,Color looks different from photos
+7,S003,color,positive,Love the color
+7,S001,color,positive,Love the color
+8,S002,quality,positive,Fabric feels premium
+7,S025,quality,negative,Zipper feels cheap
+8,S019,warmth,negative,Not warm enough below zero
+7,S022,fit,positive,Length is perfect
+8,S015,color,positive,Love the color
+7,S017,fit,positive,Length is perfect
+8,S021,warmth,negative,Not warm enough below zero
+7,S001,warmth,positive,Very warm for the weight
+8,S030,quality,negative,Stitching came loose
+8,S023,fit,negative,Shoulders feel tight
+8,S023,color,negative,Color looks different from photos
+7,S005,color,negative,Color looks different from photos
+7,S029,fit,negative,Shoulders feel tight
+8,S022,color,negative,Color looks different from photos
+8,S029,warmth,positive,Very warm for the weight

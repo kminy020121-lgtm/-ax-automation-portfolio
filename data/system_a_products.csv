@@ -1,0 +1,121 @@
+product_id,category,fabric,fiber_content,fill_type
+P0001,점퍼,NYLON TASLAN,Cotton 60% / Nylon 40%,Goose Down
+P0002,점퍼,POLY FLEECE,Nylon 100%,Synthetic
+P0003,자켓,POLY FLEECE,Polyester 88% / Spandex 12%,
+P0004,코트,POLY TWILL,Wool 70% / Polyester 30%,
+P0005,점퍼,POLY TWILL,Cotton 60% / Nylon 40%,Synthetic
+P0006,자켓,COTTON CANVAS,Nylon 100%,
+P0007,베스트,COTTON CANVAS,Polyester 88% / Spandex 12%,Goose Down
+P0008,점퍼,WOOL MELTON,Nylon 100%,Goose Down
+P0009,베스트,POLY FLEECE,Polyester 100%,
+P0010,베스트,NYLON TASLAN,Polyester 100%,
+P0011,베스트,POLY TWILL,Cotton 100%,Goose Down
+P0012,점퍼,POLY FLEECE,Cotton 60% / Nylon 40%,Duck Down
+P0013,자켓,WOOL MELTON,Wool 70% / Polyester 30%,
+P0014,자켓,COTTON CANVAS,Nylon 100%,
+P0015,베스트,WOOL MELTON,Cotton 100%,
+P0016,베스트,POLY TWILL,Cotton 60% / Nylon 40%,Synthetic
+P0017,코트,POLY TWILL,Cotton 100%,
+P0018,베스트,POLY FLEECE,Wool 70% / Polyester 30%,Synthetic
+P0019,자켓,POLY FLEECE,Wool 70% / Polyester 30%,
+P0020,점퍼,POLY TWILL,Cotton 60% / Nylon 40%,Duck Down
+P0021,점퍼,WOOL MELTON,Wool 70% / Polyester 30%,Synthetic
+P0022,점퍼,NYLON TASLAN,Cotton 60% / Nylon 40%,Goose Down
+P0023,점퍼,COTTON CANVAS,Wool 70% / Polyester 30%,Duck Down
+P0024,베스트,POLY FLEECE,Polyester 100%,
+P0025,자켓,POLY TWILL,Cotton 100%,
+P0026,점퍼,POLY FLEECE,Cotton 100%,
+P0027,베스트,COTTON CANVAS,Polyester 100%,
+P0028,점퍼,NYLON TASLAN,Cotton 60% / Nylon 40%,Synthetic
+P0029,자켓,POLY TWILL,Cotton 60% / Nylon 40%,
+P0030,자켓,COTTON CANVAS,Polyester 88% / Spandex 12%,
+P0031,자켓,POLY FLEECE,Cotton 60% / Nylon 40%,
+P0032,베스트,WOOL MELTON,Cotton 60% / Nylon 40%,Goose Down
+P0033,코트,NYLON TASLAN,Polyester 100%,
+P0034,자켓,POLY FLEECE,Polyester 100%,
+P0035,점퍼,POLY TWILL,Nylon 100%,
+P0036,자켓,COTTON CANVAS,Cotton 60% / Nylon 40%,
+P0037,자켓,POLY FLEECE,Polyester 88% / Spandex 12%,
+P0038,코트,WOOL MELTON,Polyester 100%,
+P0039,코트,COTTON CANVAS,Wool 70% / Polyester 30%,
+P0040,점퍼,NYLON TASLAN,Nylon 100%,Synthetic
+P0041,점퍼,POLY TWILL,Polyester 100%,Duck Down
+P0042,코트,POLY TWILL,Cotton 100%,
+P0043,점퍼,WOOL MELTON,Polyester 88% / Spandex 12%,
+P0044,점퍼,NYLON TASLAN,Polyester 100%,Duck Down
+P0045,자켓,WOOL MELTON,Nylon 100%,
+P0046,코트,COTTON CANVAS,Wool 70% / Polyester 30%,
+P0047,코트,POLY TWILL,Polyester 100%,
+P0048,점퍼,POLY FLEECE,Cotton 60% / Nylon 40%,
+P0049,점퍼,POLY FLEECE,Wool 70% / Polyester 30%,Duck Down
+P0050,점퍼,POLY TWILL,Nylon 100%,
+P0051,코트,NYLON TASLAN,Polyester 88% / Spandex 12%,
+P0052,점퍼,POLY FLEECE,Nylon 100%,Synthetic
+P0053,베스트,COTTON CANVAS,Polyester 100%,Goose Down
+P0054,자켓,COTTON CANVAS,Wool 70% / Polyester 30%,
+P0055,점퍼,NYLON TASLAN,Wool 70% / Polyester 30%,
+P0056,베스트,POLY TWILL,Cotton 100%,
+P0057,자켓,WOOL MELTON,Polyester 88% / Spandex 12%,
+P0058,점퍼,NYLON TASLAN,Cotton 100%,
+P0059,점퍼,POLY FLEECE,Polyester 100%,Goose Down
+P0060,베스트,POLY TWILL,Cotton 60% / Nylon 40%,Goose Down
+P0061,점퍼,NYLON TASLAN,Cotton 60% / Nylon 40%,Synthetic
+P0062,점퍼,COTTON CANVAS,Polyester 100%,Goose Down
+P0063,코트,POLY FLEECE,Nylon 100%,
+P0064,자켓,POLY FLEECE,Nylon 100%,
+P0065,자켓,WOOL MELTON,Polyester 100%,
+P0066,점퍼,COTTON CANVAS,Polyester 100%,
+P0067,코트,POLY FLEECE,Cotton 60% / Nylon 40%,
+P0068,자켓,POLY TWILL,Polyester 100%,
+P0069,베스트,WOOL MELTON,Cotton 60% / Nylon 40%,Duck Down
+P0070,점퍼,WOOL MELTON,Nylon 100%,Synthetic
+P0071,코트,COTTON CANVAS,Cotton 100%,
+P0072,자켓,POLY TWILL,Nylon 100%,
+P0073,베스트,COTTON CANVAS,Nylon 100%,Goose Down
+P0074,코트,POLY FLEECE,Cotton 100%,
+P0075,베스트,POLY TWILL,Polyester 88% / Spandex 12%,
+P0076,코트,COTTON CANVAS,Cotton 60% / Nylon 40%,
+P0077,점퍼,WOOL MELTON,Polyester 88% / Spandex 12%,Duck Down
+P0078,점퍼,POLY FLEECE,Polyester 88% / Spandex 12%,Duck Down
+P0079,베스트,POLY FLEECE,Cotton 100%,
+P0080,베스트,WOOL MELTON,Cotton 100%,Synthetic
+P0081,자켓,POLY TWILL,Wool 70% / Polyester 30%,
+P0082,자켓,POLY FLEECE,Polyester 88% / Spandex 12%,
+P0083,점퍼,COTTON CANVAS,Cotton 100%,Duck Down
+P0084,베스트,WOOL MELTON,Wool 70% / Polyester 30%,Synthetic
+P0085,코트,POLY TWILL,Cotton 60% / Nylon 40%,
+P0086,베스트,NYLON TASLAN,Polyester 100%,Goose Down
+P0087,자켓,NYLON TASLAN,Nylon 100%,
+P0088,점퍼,WOOL MELTON,Wool 70% / Polyester 30%,Duck Down
+P0089,코트,WOOL MELTON,Polyester 100%,
+P0090,점퍼,NYLON TASLAN,Wool 70% / Polyester 30%,Duck Down
+P0091,코트,NYLON TASLAN,Polyester 88% / Spandex 12%,
+P0092,점퍼,WOOL MELTON,Polyester 100%,Synthetic
+P0093,베스트,WOOL MELTON,Polyester 88% / Spandex 12%,Synthetic
+P0094,코트,POLY TWILL,Cotton 60% / Nylon 40%,
+P0095,베스트,POLY TWILL,Cotton 60% / Nylon 40%,Goose Down
+P0096,코트,POLY TWILL,Cotton 100%,
+P0097,자켓,COTTON CANVAS,Cotton 100%,
+P0098,점퍼,POLY TWILL,Polyester 100%,Duck Down
+P0099,자켓,NYLON TASLAN,Wool 70% / Polyester 30%,
+P0100,코트,WOOL MELTON,Nylon 100%,
+P0101,코트,POLY FLEECE,Cotton 60% / Nylon 40%,
+P0102,코트,WOOL MELTON,Nylon 100%,
+P0103,코트,WOOL MELTON,Polyester 88% / Spandex 12%,
+P0104,자켓,WOOL MELTON,Polyester 100%,
+P0105,점퍼,WOOL MELTON,Cotton 100%,Synthetic
+P0106,코트,POLY TWILL,Polyester 88% / Spandex 12%,
+P0107,점퍼,NYLON TASLAN,Cotton 60% / Nylon 40%,Synthetic
+P0108,자켓,NYLON TASLAN,Cotton 100%,
+P0109,코트,COTTON CANVAS,Cotton 100%,
+P0110,베스트,WOOL MELTON,Cotton 100%,
+P0111,점퍼,COTTON CANVAS,Polyester 100%,
+P0112,점퍼,NYLON TASLAN,Polyester 100%,Duck Down
+P0113,자켓,POLY TWILL,Wool 70% / Polyester 30%,
+P0114,자켓,WOOL MELTON,Cotton 60% / Nylon 40%,
+P0115,자켓,POLY FLEECE,Polyester 88% / Spandex 12%,
+P0116,자켓,COTTON CANVAS,Nylon 100%,
+P0117,코트,WOOL MELTON,Cotton 60% / Nylon 40%,
+P0118,자켓,NYLON TASLAN,Cotton 60% / Nylon 40%,
+P0119,점퍼,POLY FLEECE,Nylon 100%,Goose Down
+P0120,베스트,NYLON TASLAN,Polyester 88% / Spandex 12%,Goose Down
