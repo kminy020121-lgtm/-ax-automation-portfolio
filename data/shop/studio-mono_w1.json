@@ -1,0 +1,388 @@
+{
+ "products": [
+  {
+   "id": "st001",
+   "title": "Cropped Nylon Hooded Coat",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/1.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "110.00"
+    }
+   ]
+  },
+  {
+   "id": "st002",
+   "title": "Longline Corduroy Collared Vest",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/2.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "390.00"
+    }
+   ]
+  },
+  {
+   "id": "st003",
+   "title": "Cropped Faux Leather Hooded Coat",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/3.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "330.00"
+    }
+   ]
+  },
+  {
+   "id": "st004",
+   "title": "Signature Outer 4",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/4.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "160.00"
+    }
+   ]
+  },
+  {
+   "id": "st005",
+   "title": "Faux Leather Stand-collar Coat",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/5.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "380.00"
+    }
+   ]
+  },
+  {
+   "id": "st006",
+   "title": "Faux Leather Hooded Jacket",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/6.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "140.00"
+    }
+   ]
+  },
+  {
+   "id": "st007",
+   "title": "Nylon Collared Jacket",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/7.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "400.00"
+    }
+   ]
+  },
+  {
+   "id": "st008",
+   "title": "Signature Outer 8",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/8.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "210.00"
+    }
+   ]
+  },
+  {
+   "id": "st009",
+   "title": "Longline Fleece Stand-collar Coat",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/9.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "240.00"
+    }
+   ]
+  },
+  {
+   "id": "st010",
+   "title": "Faux Leather Stand-collar Jumper",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/10.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "210.00"
+    }
+   ]
+  },
+  {
+   "id": "st011",
+   "title": "Cropped Faux Leather Collared Vest",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/11.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "170.00"
+    }
+   ]
+  },
+  {
+   "id": "st012",
+   "title": "Denim Hooded Jacket",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/12.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "260.00"
+    }
+   ]
+  },
+  {
+   "id": "st013",
+   "title": "Cropped Nylon Crew-neck Coat",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/13.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "220.00"
+    }
+   ]
+  },
+  {
+   "id": "st014",
+   "title": "Faux Leather Crew-neck Vest",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/14.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "370.00"
+    }
+   ]
+  },
+  {
+   "id": "st015",
+   "title": "Nylon Hooded Vest",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/15.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "110.00"
+    }
+   ]
+  },
+  {
+   "id": "st016",
+   "title": "Longline Corduroy Stand-collar Vest",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/16.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "100.00"
+    }
+   ]
+  },
+  {
+   "id": "st017",
+   "title": "Longline Fleece Crew-neck Coat",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/17.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "260.00"
+    }
+   ]
+  },
+  {
+   "id": "st018",
+   "title": "Cropped Fleece Hooded Jacket",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/18.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "320.00"
+    }
+   ]
+  },
+  {
+   "id": "st019",
+   "title": "Cropped Corduroy Collared Jumper",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/19.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "250.00"
+    }
+   ]
+  },
+  {
+   "id": "st020",
+   "title": "Cropped Corduroy Hooded Coat",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/20.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "110.00"
+    }
+   ]
+  },
+  {
+   "id": "st021",
+   "title": "Cropped Fleece Stand-collar Vest",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/21.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "190.00"
+    }
+   ]
+  },
+  {
+   "id": "st022",
+   "title": "Corduroy Collared Jacket",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/22.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "330.00"
+    }
+   ]
+  },
+  {
+   "id": "st023",
+   "title": "Cropped Faux Leather Crew-neck Jumper",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/23.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "90.00"
+    }
+   ]
+  },
+  {
+   "id": "st024",
+   "title": "Wool Stand-collar Coat",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/studio-mono/24.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "220.00"
+    }
+   ]
+  }
+ ]
+}

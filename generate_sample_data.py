@@ -113,6 +113,29 @@ def new_styles(n=80):
     return rows
 
 
+def shop_snapshots():
+    """Two weekly snapshots of three fictional brand shops, in the JSON shape many shop platforms expose
+    (products -> title, product_type, tags, images). Week 2 adds new products (06_crawl_vision_labeling)."""
+    rng = random.Random(11)
+    words = {"item": ["Jacket", "Jumper", "Vest", "Coat"],
+             "neck": ["Hooded", "Collared", "Stand-collar", "Crew-neck"],
+             "length": ["Cropped", "", "Longline"],
+             "material": ["Nylon", "Fleece", "Denim", "Faux Leather", "Wool", "Corduroy"]}
+    snaps = {}
+    for brand in ["northfield", "studio-mono", "harbor-lane"]:
+        prods = []
+        for i in range(1, 31):
+            t = " ".join(x for x in [rng.choice(words["length"]), rng.choice(words["material"]),
+                                     rng.choice(words["neck"]), rng.choice(words["item"])] if x)
+            if rng.random() < 0.15:            # vague titles: the rules cannot read the neck or material
+                t = rng.choice(["Everyday Layer", "The Weekend Shell", "Signature Outer"]) + f" {i}"
+            prods.append({"id": f"{brand[:2]}{i:03d}", "title": t, "product_type": "Outerwear",
+                          "tags": [], "images": [{"src": f"https://example.com/{brand}/{i}.jpg"}],
+                          "variants": [{"price": f"{rng.randint(9, 40) * 10}.00"}], "week": 1 if i <= 24 else 2})
+        snaps[brand] = prods
+    return snaps
+
+
 def write(name, rows):
     DATA.mkdir(exist_ok=True)
     with open(DATA / name, "w", newline="", encoding="utf-8") as f:
@@ -129,3 +152,11 @@ if __name__ == "__main__":
     write("weekly_sales.csv", weekly_sales())
     write("voc.csv", voc())
     write("new_styles.csv", new_styles())
+    import json
+    shop = DATA / "shop"
+    shop.mkdir(exist_ok=True)
+    for brand, prods in shop_snapshots().items():
+        for week in (1, 2):
+            keep = [{k: v for k, v in p.items() if k != "week"} for p in prods if p["week"] <= week]
+            (shop / f"{brand}_w{week}.json").write_text(json.dumps({"products": keep}, indent=1), encoding="utf-8")
+    print(f"[OK] data/shop/ (3 brands x 2 weekly snapshots)")

@@ -21,6 +21,11 @@ registry = load("01_registration_automation/registry.py")
 chk = load("02_consistency_check/check_master_data.py")
 sql = load("03_sql_reporting/run_sql.py")
 pipe = load("04_report_pipeline/pipeline.py")
+sys.path.insert(0, str(ROOT / "06_crawl_vision_labeling"))
+crawl = load("06_crawl_vision_labeling/crawl_and_label.py")
+learn = load("06_crawl_vision_labeling/learn_from_edits.py")
+rulef = load("07_ai_rule_files/install.py")
+lint = load("07_ai_rule_files/check_html.py")
 
 
 def _row(style, item, color="07BK"):
@@ -94,6 +99,51 @@ def test_sql_total_equals_raw_sum():
 def test_pipeline_rule_summary():
     stats = pipe.aggregate(pipe.collect(8))
     assert stats["total"] > 0 and "comments this week" in pipe.rule_summary(stats)
+
+
+
+def test_classify_rule_and_fallback():
+    assert pipe.classify_rule("Zipper feels cheap") == ("quality", "negative")
+    assert pipe.classify_rule("Very warm for the weight") == ("warmth", "positive")
+    rows, source, agreement = pipe.classify(pipe.collect(8))
+    assert source in ("Claude", "rule-based") and 0 <= agreement <= 1
+
+
+def test_new_in_is_only_what_was_added():
+    w1 = [{"brand": "b", "id": "1"}, {"brand": "b", "id": "2"}]
+    w2 = w1 + [{"brand": "b", "id": "3"}]
+    assert [p["id"] for p in crawl.new_in(w2, w1)] == ["3"]
+    assert crawl.new_in(w1, w1) == []
+
+
+def test_title_rules_and_manual_edit_wins():
+    lab = crawl.label_by_rules("Cropped Faux Leather Hooded Jacket")
+    assert lab == {"item": "Jacket", "neck": "Hood", "length": "Cropped", "material": "Leather"}
+    assert crawl.label_by_rules("Signature Outer 3")["neck"] == ""        # vague title -> left empty, not guessed
+    rows = crawl.apply_edits([{"brand": "b", "id": "1", "neck": ""}], [{"brand": "b", "id": "1", "set": {"neck": "Stand"}}])
+    assert rows[0]["neck"] == "Stand" and rows[0]["source_neck"] == "manual"
+
+
+def test_learn_from_edits_flags_conflicts():
+    prods = [{"brand": "b", "id": i, "title": f"Weekend Shell {i}"} for i in "123"]
+    edits = [{"brand": "b", "id": "1", "set": {"item": "Jacket", "neck": "Hood"}},
+             {"brand": "b", "id": "2", "set": {"item": "Jacket", "neck": "Stand"}},
+             {"brand": "b", "id": "3", "set": {"item": "Jacket", "neck": "Hood"}}]
+    props = {(p["field"], p["keyword"], p["value"]): p for p in learn.propose(edits, prods, crawl.LABELS)}
+    assert props[("item", "shell", "Jacket")]["support"] == 3 and not props[("item", "shell", "Jacket")]["conflict"]
+    assert props[("neck", "shell", "Hood")]["conflict"]
+
+
+def test_rule_install_is_idempotent_and_checker_catches_breaks():
+    import tempfile
+    tmp = Path(tempfile.mkdtemp())
+    rulef.install(tmp)
+    rulef.install(tmp)
+    assert (tmp / ".claude" / "rules" / "report-design.md").exists()
+    assert (tmp / "CLAUDE.md").read_text(encoding="utf-8").count(rulef.MARK) == 1
+    ok = "<style>:root{--a:#fff}.x{color:var(--a);font-weight:600;border-radius:12px}</style>"
+    bad = "<style>.x{color:#123456;font-weight:700;border-radius:24px}</style>"
+    assert lint.check(ok) == [] and len(lint.check(bad)) == 3
 
 
 if __name__ == "__main__":

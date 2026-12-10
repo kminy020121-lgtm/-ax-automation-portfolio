@@ -12,8 +12,11 @@ and are not included.
 | `01_registration_automation/` | Registers new styles in a system following a licensor's guideline: rules decide the codes, then preview → one pilot record → batch → re-query check. Styles the rules cannot decide go to a person. Optional Playwright backend drives a mock screen (RPA) | Python, rule design, RPA, verification |
 | `02_consistency_check/` | Compares product data (category, fabric, fiber content, fill) between two systems that use different formats, with field rules kept in `rules.json`, and outputs only the rows a reviewer must fix | Python, rule design, data validation |
 | `03_sql_reporting/` | Weekly style performance query (window functions: week-over-week %, cumulative sell-through, rank) run with DuckDB and cross-checked against raw totals. `review_store.sql` is the PostgreSQL schema behind the shared review app (rules + change history + done marks) | SQL, PostgreSQL schema design, transactions |
-| `04_report_pipeline/` | Collect → aggregate → LLM summary → HTML report → messenger webhook. Falls back to a rule-based summary when no LLM is available | Python, Claude API, automation |
+| `04_report_pipeline/` | Collect → LLM classification (fixed label list in the prompt, answers outside it rejected) → aggregate → LLM summary → HTML report → messenger webhook. Falls back to rules when no LLM is available | Python, Claude API, prompt design, automation |
 | `05_internal_data_access/` | How Claude Code, connected through MCP to the company's data knowledge graph, finds and queries internal data (simplified, placeholders only) | MCP, API integration, Claude Code workflow |
+| `06_crawl_vision_labeling/` | Weekly competitor new-in tracker: crawl shop feeds → new-in vs last week → label on one standard (title rules → vision model → manual edits) → repeated corrections proposed as new rules | Python, crawling, Vision AI, rule learning |
+| `07_ai_rule_files/` | A team standard packaged as AI rule files + one-command installer + a checker that proves the output follows the rules | AI agent configuration, standardization |
+| `08_ai_training/` | Outline of the AI / automation sessions I ran for teammates | Training |
 | `tests/` | Tests for the registration rules and run order, the checker, the SQL cross-check and the pipeline | Testing |
 
 ## Run
@@ -25,6 +28,10 @@ python 01_registration_automation/register.py  # --backend browser: drive the mo
 python 02_consistency_check/check_master_data.py
 python 03_sql_reporting/run_sql.py
 python 04_report_pipeline/pipeline.py          # optional: ANTHROPIC_API_KEY, WEBHOOK_URL
+python 06_crawl_vision_labeling/crawl_and_label.py   # --vision: label vague titles from the image
+python 06_crawl_vision_labeling/learn_from_edits.py
+python 07_ai_rule_files/install.py path/to/project
+python 07_ai_rule_files/check_html.py reports/weekly_report.html
 python -m pytest tests                         # or: python tests/test_demos.py
 ```
 
@@ -45,8 +52,27 @@ fill type, missing rows, fabric).
   their rules and progress are stored in PostgreSQL (`review_store.sql`).
 - **03 ↔ weekly sales dashboards.** Weekly style queries against internal sales views, followed by a
   verification step (total = sum of parts) before anything is shared.
-- **04 ↔ weekly customer-feedback report.** Data collection, an LLM summary by product and automatic
-  delivery to the team messenger every week. Report production time fell by about 92%.
+- **04 ↔ weekly customer-feedback report.** Data collection, LLM summary and classification by product
+  group, automatic delivery to the team messenger every week. Report production time fell by about 92%.
+- **05 ↔ internal data access.** Claude Code connected through MCP to the company data knowledge graph;
+  SQL queries and total = sum-of-parts checks before sharing.
+- **06 ↔ competitor tracker and market labeling.** Crawling and Vision AI classification of about 2,800
+  products from 21 brands every week on the same standard as our own products; teammates' manual
+  corrections are analyzed and generalized into rules.
+- **07 ↔ team design system as AI rule files.** Distributed to the team with an install script.
+- **08 ↔ AI training.** Sessions for teammates as part of the company-wide AX effort.
+
+| Claim in my resume / portfolio | Where to see the pattern |
+|---|---|
+| 18 tools and dashboards built with Claude Code (9 team-shared) | whole repository (patterns, not the internal tools) |
+| System registration automation (preview → pilot → batch → re-query) | `01_registration_automation/` |
+| Cross-system check app, review time about 1.5 h → 10 min | `02_consistency_check/`, `03_sql_reporting/review_store.sql` |
+| SQL queries with total / sub-total checks | `03_sql_reporting/` |
+| VOC report: LLM summary · classification, about 92% less time | `04_report_pipeline/` |
+| MCP connection to internal data | `05_internal_data_access/` |
+| Crawling · Vision AI, 21 brands · about 2,800 products weekly | `06_crawl_vision_labeling/` |
+| AI rule files packaging the team design system | `07_ai_rule_files/` |
+| AI / automation training for teammates | `08_ai_training/` |
 
 ## Notes
 

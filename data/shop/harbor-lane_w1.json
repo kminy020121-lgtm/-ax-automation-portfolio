@@ -1,0 +1,388 @@
+{
+ "products": [
+  {
+   "id": "ha001",
+   "title": "Cropped Faux Leather Stand-collar Jumper",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/1.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "250.00"
+    }
+   ]
+  },
+  {
+   "id": "ha002",
+   "title": "Corduroy Crew-neck Jumper",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/2.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "180.00"
+    }
+   ]
+  },
+  {
+   "id": "ha003",
+   "title": "Longline Wool Stand-collar Coat",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/3.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "160.00"
+    }
+   ]
+  },
+  {
+   "id": "ha004",
+   "title": "Longline Nylon Crew-neck Jacket",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/4.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "110.00"
+    }
+   ]
+  },
+  {
+   "id": "ha005",
+   "title": "Everyday Layer 5",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/5.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "130.00"
+    }
+   ]
+  },
+  {
+   "id": "ha006",
+   "title": "Longline Faux Leather Crew-neck Coat",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/6.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "390.00"
+    }
+   ]
+  },
+  {
+   "id": "ha007",
+   "title": "Fleece Stand-collar Coat",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/7.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "390.00"
+    }
+   ]
+  },
+  {
+   "id": "ha008",
+   "title": "Longline Denim Hooded Jumper",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/8.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "100.00"
+    }
+   ]
+  },
+  {
+   "id": "ha009",
+   "title": "Fleece Hooded Jacket",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/9.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "230.00"
+    }
+   ]
+  },
+  {
+   "id": "ha010",
+   "title": "Cropped Corduroy Stand-collar Vest",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/10.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "240.00"
+    }
+   ]
+  },
+  {
+   "id": "ha011",
+   "title": "Longline Faux Leather Hooded Coat",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/11.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "160.00"
+    }
+   ]
+  },
+  {
+   "id": "ha012",
+   "title": "Longline Wool Stand-collar Jumper",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/12.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "360.00"
+    }
+   ]
+  },
+  {
+   "id": "ha013",
+   "title": "Cropped Faux Leather Crew-neck Jumper",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/13.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "220.00"
+    }
+   ]
+  },
+  {
+   "id": "ha014",
+   "title": "Longline Fleece Collared Jumper",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/14.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "310.00"
+    }
+   ]
+  },
+  {
+   "id": "ha015",
+   "title": "Cropped Denim Stand-collar Jumper",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/15.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "210.00"
+    }
+   ]
+  },
+  {
+   "id": "ha016",
+   "title": "Cropped Fleece Collared Jumper",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/16.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "250.00"
+    }
+   ]
+  },
+  {
+   "id": "ha017",
+   "title": "Nylon Crew-neck Coat",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/17.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "170.00"
+    }
+   ]
+  },
+  {
+   "id": "ha018",
+   "title": "Cropped Faux Leather Hooded Jacket",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/18.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "310.00"
+    }
+   ]
+  },
+  {
+   "id": "ha019",
+   "title": "Nylon Stand-collar Jumper",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/19.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "390.00"
+    }
+   ]
+  },
+  {
+   "id": "ha020",
+   "title": "Everyday Layer 20",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/20.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "160.00"
+    }
+   ]
+  },
+  {
+   "id": "ha021",
+   "title": "Cropped Fleece Collared Vest",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/21.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "150.00"
+    }
+   ]
+  },
+  {
+   "id": "ha022",
+   "title": "Everyday Layer 22",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/22.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "290.00"
+    }
+   ]
+  },
+  {
+   "id": "ha023",
+   "title": "Faux Leather Crew-neck Vest",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/23.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "320.00"
+    }
+   ]
+  },
+  {
+   "id": "ha024",
+   "title": "Cropped Corduroy Hooded Jumper",
+   "product_type": "Outerwear",
+   "tags": [],
+   "images": [
+    {
+     "src": "https://example.com/harbor-lane/24.jpg"
+    }
+   ],
+   "variants": [
+    {
+     "price": "380.00"
+    }
+   ]
+  }
+ ]
+}

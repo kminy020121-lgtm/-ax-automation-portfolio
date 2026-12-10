@@ -1,0 +1,13 @@
+{
+  "_note": "One shared label standard: every source (shop crawl, vision, manual edit) must end in these values.",
+  "fields": {
+    "item":     {"values": ["Jacket", "Jumper", "Vest", "Coat"],
+                 "keywords": {"jacket": "Jacket", "jumper": "Jumper", "vest": "Vest", "gilet": "Vest", "coat": "Coat"}},
+    "neck":     {"values": ["Hood", "Collar", "Stand", "Round"],
+                 "keywords": {"hooded": "Hood", "hoodie": "Hood", "collared": "Collar", "stand-collar": "Stand", "crew-neck": "Round"}},
+    "length":   {"values": ["Cropped", "Regular", "Long"], "default": "Regular",
+                 "keywords": {"cropped": "Cropped", "longline": "Long"}},
+    "material": {"values": ["Nylon", "Fleece", "Denim", "Leather", "Wool", "Corduroy"],
+                 "keywords": {"nylon": "Nylon", "fleece": "Fleece", "denim": "Denim", "leather": "Leather", "wool": "Wool", "corduroy": "Corduroy"}}
+  }
+}
