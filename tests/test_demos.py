@@ -26,6 +26,8 @@ crawl = load("06_crawl_vision_labeling/crawl_and_label.py")
 learn = load("06_crawl_vision_labeling/learn_from_edits.py")
 rulef = load("07_ai_rule_files/install.py")
 lint = load("07_ai_rule_files/check_html.py")
+mkxl = load("09_excel_consolidation/make_sample_excels.py")
+cons = load("09_excel_consolidation/consolidate.py")
 
 
 def _row(style, item, color="07BK"):
@@ -144,6 +146,20 @@ def test_rule_install_is_idempotent_and_checker_catches_breaks():
     ok = "<style>:root{--a:#fff}.x{color:var(--a);font-weight:600;border-radius:12px}</style>"
     bad = "<style>.x{color:#123456;font-weight:700;border-radius:24px}</style>"
     assert lint.check(ok) == [] and len(lint.check(bad)) == 3
+
+
+
+def test_excel_consolidation_cleans_and_verifies():
+    import tempfile
+    mkxl.OUT = Path(tempfile.mkdtemp())
+    xl = mkxl.make()
+    data, raw, dropped = cons.consolidate(xl)
+    assert len(data) == 40 and {d["season"] for d in data} == {"27S", "27F"}
+    assert {d["item"] for d in data} == {"Jumper", "Wind Jacket", "Sweatshirt", "Hoodie"}   # one vocabulary
+    assert dropped == 80                                                                     # HK/TW inside HMD
+    assert cons.verify(data, raw) == sum(d["sale_qty"] for d in data)
+    # the duplicated "KR 오더수량" header and the title row in the fall file did not break the read
+    assert all(d["order_qty"] > 0 for d in data if d["season"] == "27F")
 
 
 if __name__ == "__main__":

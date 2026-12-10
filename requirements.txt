@@ -1,5 +1,6 @@
 duckdb>=1.0
 pandas>=2.0
+openpyxl>=3.1   # 09_excel_consolidation
 anthropic   # optional: LLM summary in 03_report_pipeline
 pytest      # optional
 playwright  # optional: --backend browser in 01_registration_automation

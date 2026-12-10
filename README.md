@@ -17,6 +17,7 @@ and are not included.
 | `06_crawl_vision_labeling/` | Weekly competitor new-in tracker: crawl shop feeds → new-in vs last week → label on one standard (title rules → vision model → manual edits) → repeated corrections proposed as new rules | Python, crawling, Vision AI, rule learning |
 | `07_ai_rule_files/` | A team standard packaged as AI rule files + one-command installer + a checker that proves the output follows the rules | AI agent configuration, standardization |
 | `08_ai_training/` | Outline of the AI / automation sessions I ran for teammates | Training |
+| `09_excel_consolidation/` | Scattered Excel files (renamed sheets, moved/duplicated headers, mixed names, double-counted region codes, two currencies) → cleaning rules as data → one dataset → one dashboard, with total = sum-of-parts verification | Python, data cleansing, Excel, verification |
 | `tests/` | Tests for the registration rules and run order, the checker, the SQL cross-check and the pipeline | Testing |
 
 ## Run
@@ -32,6 +33,8 @@ python 06_crawl_vision_labeling/crawl_and_label.py   # --vision: label vague tit
 python 06_crawl_vision_labeling/learn_from_edits.py
 python 07_ai_rule_files/install.py path/to/project
 python 07_ai_rule_files/check_html.py reports/weekly_report.html
+python 09_excel_consolidation/make_sample_excels.py
+python 09_excel_consolidation/consolidate.py
 python -m pytest tests                         # or: python tests/test_demos.py
 ```
 
@@ -60,6 +63,8 @@ fill type, missing rows, fabric).
   products from 21 brands every week on the same standard as our own products; teammates' manual
   corrections are analyzed and generalized into rules.
 - **07 ↔ team design system as AI rule files.** Distributed to the team with an install script.
+- **09 ↔ consolidated dashboards.** Planning RAW, sales, order and labeling Excel files merged into team
+  dashboards with one source per metric; upload a new RAW file and the server rebuilds the dashboard.
 - **08 ↔ AI training.** Sessions for teammates as part of the company-wide AX effort.
 
 | Claim in my resume / portfolio | Where to see the pattern |
@@ -73,6 +78,7 @@ fill type, missing rows, fabric).
 | Crawling · Vision AI, 21 brands · about 2,800 products weekly | `06_crawl_vision_labeling/` |
 | AI rule files packaging the team design system | `07_ai_rule_files/` |
 | AI / automation training for teammates | `08_ai_training/` |
+| Scattered Excel data consolidated into one dashboard, one source per metric, data cleansing | `09_excel_consolidation/` |
 
 ## Notes
 

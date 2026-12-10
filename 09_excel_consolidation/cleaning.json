@@ -1,0 +1,22 @@
+{
+  "_note": "Cleaning rules kept as data, so a new header name or code is one line here, not a code change.",
+  "headers": {
+    "style":    ["STYLE_CD", "품번", "Style No"],
+    "item":     ["ITEM", "아이템"],
+    "season":   ["Season", "시즌"],
+    "tag_kr":   ["TAG_KR", "KR 택가"],
+    "tag_cn":   ["TAG_CN", "CN 택가"],
+    "ord_kr":   ["ORD_QTY_KR", "KR 오더수량"],
+    "ord_cn":   ["ORD_QTY_CN", "CN 오더수량"],
+    "region":   ["Region", "국가"],
+    "currency": ["Currency", "통화"],
+    "sale_qty": ["Sales Qty", "판매수량"],
+    "sale_amt": ["Sales Amount", "판매금액"]
+  },
+  "items": {"jp": "Jumper", "점퍼": "Jumper", "jumper": "Jumper",
+            "wj": "Wind Jacket", "wind jacket": "Wind Jacket", "윈드자켓": "Wind Jacket",
+            "mt": "Sweatshirt", "맨투맨": "Sweatshirt", "sweatshirt": "Sweatshirt",
+            "hd": "Hoodie", "후드": "Hoodie", "hoodie": "Hoodie"},
+  "combined_regions": {"HMD": ["HK", "TW"]},
+  "fx_cny_krw": {"27S": 195, "27F": 200}
+}
